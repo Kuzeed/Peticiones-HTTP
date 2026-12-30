@@ -1,11 +1,22 @@
-import { PokemonApp } from './pokemon/pokemon-app'
 import './style.css'
+import javascriptLogo from './javascript.svg'
+import viteLogo from './assets/vite.svg'
+import { UsersApp } from './users/users-app'
 
 document.querySelector('#app').innerHTML = `
-<main>
-  <h1 id="app-title">Hola mundo</h1>
-  <section class="information-card"></section>
-</main>
+  <div>
+    <a href="https://vite.dev" target="_blank">
+      <img src="${viteLogo}" class="logo" alt="Vite logo" />
+    </a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+      <img src="${javascriptLogo}" class="logo vanilla" alt="JavaScript logo" />
+    </a>
+    <h1 id="app-title">Hello Vite!</h1>
+    <div class="card">
+      Loading...
+    </div>
+  </div>
 `
+const element = document.querySelector('.card')
 
-PokemonApp( document.querySelector('.information-card'))
+UsersApp(element);
